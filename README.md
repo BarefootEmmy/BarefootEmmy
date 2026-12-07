@@ -1,1 +1,7 @@
+<a href = "https://github.com/BarefootJoey/BarefootJoey/graphs/contributors">
+  <img src = "https://contrib.rocks/image?repo=BarefootEmmy/BarefootEmmy"/>
+</a>
 
+<h1 align="center">👋 hello world</h1>
+
+Welcome to my GitHub, where you can find the collection of my open-sourced software projects. Please don't forget to star this repo if you found the code useful, or [fork this repo](FORKING.md) if you want your own similar GitHub profile README.md!
