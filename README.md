@@ -1,3 +1,5 @@
+<div align="center">
+
 <a href = "https://github.com/BarefootJoey/BarefootJoey/graphs/contributors">
   <img src = "https://contrib.rocks/image?repo=BarefootEmmy/BarefootEmmy"/>
 </a>
