@@ -9,3 +9,5 @@
 Welcome to my GitHub, where you can find the collection of my open-sourced software projects. Please don't forget to star this repo if you found the code useful, or [fork this repo](FORKING.md) if you want your own similar GitHub profile README.md!
 
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=barefootemmy&theme=chartreuse-dark" alt="GitHub Streaks" title="Github Streaks" /></p> <!-- Note: Not rendering occasionally -->
+
+I talk like the #Romans (what's popular) ✨, but I don't think like them (what's possible) 🧠
