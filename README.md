@@ -14,4 +14,4 @@ I talk with the #Romans (what's popular) 🤝, but I don't think like them (what
 
 🌱 Rooted in the past. Branching into the future.
 
-The source, therefore, of all is God. — Corpus Hermeticum XI:3
+"The source, therefore, of all is God." — Corpus Hermeticum XI:3
