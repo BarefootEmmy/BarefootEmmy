@@ -11,3 +11,5 @@ Welcome to my GitHub, where you can find the collection of my open-sourced softw
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=barefootemmy&theme=chartreuse-dark" alt="GitHub Streaks" title="Github Streaks" /></p> <!-- Note: Not rendering occasionally -->
 
 I talk with the #Romans (what's popular) 🤝, but I don't think like them (what's possible) 🧠
+
+🌱 Rooted in the past. Branching into the future.
