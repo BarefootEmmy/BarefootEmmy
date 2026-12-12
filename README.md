@@ -13,3 +13,5 @@ Welcome to my GitHub, where you can find the collection of my open-sourced softw
 I talk with the #Romans (what's popular) 🤝, but I don't think like them (what's possible) 🧠
 
 🌱 Rooted in the past. Branching into the future.
+
+The source, therefore, of all is God. — Corpus Hermeticum XI:3
